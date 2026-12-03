@@ -1,6 +1,7 @@
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import ModuleListScreen from "./src/components/screens/ModuleListScreen";
+import ModuleAddScreen from "./src/components/screens/ModuleAddScreen";
 import ModuleViewScreen from "./src/components/screens/ModuleViewScreen";
 
 const Stack = createNativeStackNavigator();
@@ -19,6 +20,11 @@ export const App = () => {
           name="ModuleListScreen"
           component={ModuleListScreen}
           options={{ title: "List modules" }}
+        />
+        <Stack.Screen
+          name="ModuleAddScreen"
+          component={ModuleAddScreen}
+          options={{ title: "Add module" }}
         />
         <Stack.Screen
           name="ModuleViewScreen"
