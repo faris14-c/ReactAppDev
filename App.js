@@ -4,6 +4,7 @@ import ModuleListScreen from "./src/components/screens/ModuleListScreen";
 import ModuleAddScreen from "./src/components/screens/ModuleAddScreen";
 import ModuleViewScreen from "./src/components/screens/ModuleViewScreen";
 import ModuleModifyScreen from "./src/components/screens/ModuleModifyScreen";
+import CourseListScreen from "./src/components/screens/CourseListScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -11,16 +12,16 @@ export const App = () => {
   return (
     <NavigationContainer>
       <Stack.Navigator
-        initialRouteName="ModuleListScreen"
+        initialRouteName="CourseListScreen"
         screenOptions={{
           headerStyle: { backgroundColor: "black" },
           headerTintColor: "white",
         }}
       >
         <Stack.Screen
-          name="ModuleListScreen"
-          component={ModuleListScreen}
-          options={{ title: "List modules" }}
+          name="CourseListScreen"
+          component={CourseListScreen}
+          options={{ title: "List courses" }}
         />
         <Stack.Screen
           name="ModuleAddScreen"
