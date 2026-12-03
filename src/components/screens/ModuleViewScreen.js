@@ -8,7 +8,7 @@ const ModuleViewScreen = ({ navigation, route }) => {
 
   // State -----------------------------------
   // Handlers --------------------------------
-  const gotoModifyScreen = () => console.log("Modify screen coming next");
+  const gotoModifyScreen = () => navigation.navigate("ModuleModifyScreen", { module, onModify });
 
   // View ------------------------------------
   return (

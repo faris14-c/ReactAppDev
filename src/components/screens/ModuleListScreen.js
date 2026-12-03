@@ -22,13 +22,25 @@ const ModuleListScreen = ({ navigation }) => {
     setModules(modules.filter((item) => item.ModuleID !== module.ModuleID));
   };
 
+  const handleModify = (updatedModule) =>
+  setModules(
+    modules.map((module) =>
+      module.ModuleID === updatedModule.ModuleID ? updatedModule : module
+    )
+  );
+
   const onDelete = (module) => {
     handleDelete(module);
     navigation.goBack();
   };
 
+  const onModify = (module) => {
+  handleModify(module);
+  navigation.navigate("ModuleViewScreen", { module, onDelete, onModify });
+};
+
   const gotoViewScreen = (module) =>
-    navigation.navigate("ModuleViewScreen", { module, onDelete });
+    navigation.navigate("ModuleViewScreen", { module, onDelete, onModify});
 
   const gotoAddScreen = () =>
   navigation.navigate("ModuleAddScreen", { onAdd });
