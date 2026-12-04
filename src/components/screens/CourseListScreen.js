@@ -12,12 +12,22 @@ const CourseListScreen = ({ navigation }) => {
   const [courses, setCourses] = useState(initialCourses);
 
   // Handlers --------------------------------
-  const handleSelect = (course) => console.log(`Selected ${course.CourseName}`);
+  const handleDelete = (course) => {
+  setCourses(courses.filter((item) => item.CourseID !== course.CourseID));
+};
+
+const onDelete = (course) => {
+  handleDelete(course);
+  navigation.goBack();
+};
+
+const gotoViewScreen = (course) =>
+  navigation.navigate("CourseViewScreen", { course, onDelete });
 
   // View ------------------------------------
   return (
     <Screen>
-      <CourseList courses={courses} onSelect={handleSelect} />
+      <CourseList courses={courses} onSelect={gotoViewScreen} />
     </Screen>
   );
 };
