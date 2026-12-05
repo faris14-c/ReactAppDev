@@ -9,7 +9,7 @@ const CourseViewScreen = ({ navigation, route }) => {
   // State -----------------------------------
   // Handlers --------------------------------
   const gotoModifyScreen = () =>
-    console.log("Modify course screen coming next");
+    navigation.navigate("CourseModifyScreen", { course, onModify });
 
   // View ------------------------------------
   return (
