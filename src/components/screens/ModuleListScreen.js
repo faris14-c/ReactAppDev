@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { LogBox, StyleSheet, View } from "react-native";
 import Screen from "../layout/Screen.js";
-import ModuleList from "../entity/modules/ModuleList.js";
+import ModuleList from "../entity/moduleList.js";
 import { Button, ButtonTray } from "../UI/Button.js";
 import Icons from "../UI/Icons.js";
 import initialModules from "../../data/modules.js";

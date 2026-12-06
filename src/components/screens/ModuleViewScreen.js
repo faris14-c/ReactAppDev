@@ -1,6 +1,6 @@
 import { StyleSheet } from "react-native";
 import Screen from "../layout/Screen.js";
-import ModuleView from "../entity/modules/ModuleView.js";
+import ModuleView from "../entity/moduleView.js";
 
 const ModuleViewScreen = ({ navigation, route }) => {
   // Initialisations -------------------------

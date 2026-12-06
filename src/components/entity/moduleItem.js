@@ -1,4 +1,5 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
+import Selector from "../UI/Selector.js";
 
 const ModuleItem = ({ module, onSelect }) => {
   // Initialisations ---------------------
@@ -8,13 +9,13 @@ const ModuleItem = ({ module, onSelect }) => {
 
   // View --------------------------------
   return (
-    <Pressable onPress={handleSelect}>
+    <Selector onPress={handleSelect}>
       <View style={styles.item}>
         <Text style={styles.text}>
           {module.ModuleCode} {module.ModuleName}
         </Text>
       </View>
-    </Pressable>
+    </Selector>
   );
 };
 

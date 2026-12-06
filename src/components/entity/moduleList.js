@@ -1,5 +1,5 @@
 import { ScrollView, StyleSheet } from 'react-native';
-import ModuleItem from './ModuleItem.js';
+import ModuleItem from './moduleItem.js';
 
 const ModuleList = ({ modules, onSelect }) => {
   // Initialisations ---------------------

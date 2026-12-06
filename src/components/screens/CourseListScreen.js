@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { LogBox, StyleSheet, View } from "react-native";
 import Screen from "../layout/Screen.js";
-import CourseList from "../entity/courses/CourseList.js";
+import CourseList from "../entity/CourseList.js";
 import initialCourses from "../../data/courses.js";
 import { Button, ButtonTray } from "../UI/Button.js";
 import Icons from "../UI/Icons.js";

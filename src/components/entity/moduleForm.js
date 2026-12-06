@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { StyleSheet } from "react-native";
-import Icons from "../../UI/Icons.js";
-import Form from "../../UI/Form.js";
+import Icons from "../UI/Icons.js";
+import Form from "../UI/Form.js";
 
 const defaultModule = {
   ModuleID: null,

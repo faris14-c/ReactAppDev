@@ -1,6 +1,6 @@
 import { StyleSheet } from "react-native";
 import Screen from "../layout/Screen.js";
-import ModuleForm from "../entity/modules/ModuleForm.js";
+import ModuleForm from "../entity/moduleForm.js";
 
 const ModuleAddScreen = ({ navigation, route }) => {
   // Initialisations -------------------------
